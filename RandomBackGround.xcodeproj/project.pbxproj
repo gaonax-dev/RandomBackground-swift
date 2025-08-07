@@ -8,11 +8,13 @@
 
 /* Begin PBXBuildFile section */
 		FECCBA1B2E44B4AF0025DA60 /* RandomBackGroundApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FECCBA1A2E44B4AF0025DA60 /* RandomBackGroundApp.swift */; };
+		FECCBA1D2E44BE8A0025DA60 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = FECCBA1C2E44BE8A0025DA60 /* .gitignore */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		FECCBA062E44ADB50025DA60 /* RandomBackGround.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RandomBackGround.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FECCBA1A2E44B4AF0025DA60 /* RandomBackGroundApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomBackGroundApp.swift; sourceTree = "<group>"; };
+		FECCBA1C2E44BE8A0025DA60 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -40,6 +42,7 @@
 				FECCBA082E44ADB50025DA60 /* RandomBackGround */,
 				FECCBA072E44ADB50025DA60 /* Products */,
 				FECCBA1A2E44B4AF0025DA60 /* RandomBackGroundApp.swift */,
+				FECCBA1C2E44BE8A0025DA60 /* .gitignore */,
 			);
 			sourceTree = "<group>";
 		};
@@ -115,6 +118,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FECCBA1D2E44BE8A0025DA60 /* .gitignore in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
